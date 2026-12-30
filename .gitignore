@@ -1,0 +1,37 @@
+# Données — aucune image dans Git
+dataset2/
+*.jpg
+*.jpeg
+*.png
+*.dcm
+
+# Modèles et checkpoints
+checkpoints/
+mlruns/
+mlartifacts/
+
+# Résultats générés
+results/
+logs/
+split.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.env
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+mlflow.db
+_test_err.txt
+_test_out.txt
+run_training.ps1
